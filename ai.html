@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIとつなぐ — イイトコ</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root{--bg:#fffbf5;--fg:#2a2118;--muted:#7c7266;--line:#e7dfd5;--accent:#2e7d6f;--card:#fff}
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#14171a;--fg:#e9e5df;--muted:#9aa0a6;--line:#2b3035;--accent:#7fcbbb;--card:#1b1f23}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);line-height:1.9;
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  a{color:var(--accent)}
+  h1{font-size:clamp(24px,5vw,34px);margin:0 0 8px}
+  h2{font-size:clamp(17px,3.6vw,21px);margin:44px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+  p,li{font-size:15.5px}
+  code{background:var(--card);padding:2px 6px;border-radius:4px;font-size:13px}
+  .note{color:var(--muted);font-size:13.5px}
+  .back{display:inline-block;margin-bottom:28px;font-size:14px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">← イイトコ</a>
+<h1>AIとつなぐ</h1>
+<p>ふだん使っているAIに、お店の名前やグルメサイトの共有文を送るだけで、イイトコの「行ってみたい」「行った」に追加できます。</p>
+
+<h2>はじめに: 専用リンクを作る</h2>
+<ol>
+<li>イイトコの「マイページ」右上の歯車 →「設定」→「AIとつなぐ」</li>
+<li>「専用リンクを作る」を押し、内容を確かめて同意する</li>
+<li>「リンクをコピー」</li>
+</ol>
+<p><strong>専用リンクは、ほかの人に教えないでください。</strong>知っている人は、あなたの記録を追加できます。教えてしまったかもしれないときは、「リンクを作り直す」か「無効にする」を押してください。</p>
+
+<h2>Claude の場合</h2>
+<ol>
+<li>ブラウザで <a href="https://claude.ai/customize/connectors">claude.ai のコネクタ設定</a>(Customize → Connectors)を開く</li>
+<li>「Add」→「Add custom connector」を選ぶ</li>
+<li>名前に「イイトコ」、URL に専用リンクを貼って「Continue」</li>
+<li>サインイン方法は「No sign-in」を選んで「Add」</li>
+</ol>
+<p class="note">無料プランでも使えます(追加できるコネクタは1つまで)。一度追加すると、スマホの Claude アプリでも使えます。画面の言葉は、変わることがあります。</p>
+
+<h2>ChatGPT の場合</h2>
+<ol>
+<li>ブラウザで <a href="https://chatgpt.com/plugins">chatgpt.com/plugins</a> を開く</li>
+<li>「+」→「Add custom MCP server」を選ぶ</li>
+<li>名前に「イイトコ」、Server URL に専用リンクを貼る</li>
+<li>認証は「No authentication」を選び、注意を確かめて作成し、インストールする</li>
+</ol>
+<p class="note">プランや設定によっては、使えないことがあります。ウェブ版で使ってください。</p>
+
+<h2>使い方の例</h2>
+<ul>
+<li>「このお店を行ってみたいに追加して」+ お店の名前や、食べログの「共有」でコピーした文章</li>
+<li>「昨日ここに行った。星4で、ひとことは『ハンバーグがおいしい』」</li>
+<li>何軒かまとめて送ることもできます。</li>
+</ul>
+<p>AIができるのは、お店を探すこと、「行ってみたい」への追加、「行った」の記録だけです。修正や削除はイイトコのアプリで行ってください。AIがお店を取り違えることがあるので、追加されたお店はアプリで確かめてください。</p>
+<p class="note">お店が見つからないときは、アプリの検索から追加してください。AIに渡る情報は<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+</div>
+</body>
+</html>
